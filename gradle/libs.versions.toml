@@ -2,7 +2,7 @@
 andoidxActivityCompose = "1.13.0"
 androidMaterial = "1.14.0"
 androidxTest = "1.7.0"
-appCompat = "1.7.1"
+appCompat = "1.8.0"
 buildLogic = "0.3.7"
 coilCompose = "3.5.0"
 commonsCSV = "1.14.1"
@@ -15,7 +15,7 @@ junit = "4.13.2"
 kotlinxIo = "0.9.1"
 ktor = "3.6.0"
 room = "2.8.5"
-serialization = "1.11.0"
+serialization = "1.12.0"
 sqlite = "2.7.0"
 
 [libraries]
